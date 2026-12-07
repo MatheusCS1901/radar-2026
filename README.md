@@ -22,6 +22,17 @@ O arquivo `corpus_eleicoes_2026_final.csv` excede o limite de 100 MB do Git e es
 2. Extraia o `corpus_eleicoes_2026_final.csv` na pasta raiz do projeto.
 3. Siga os comandos de indexação (`preparar` e `construir`).
 
+## Integrantes
+
+Projeto desenvolvido para a disciplina de **Recuperação de Dados e Informações da Web** (PUC Minas):
+
+- Eberson Soares Sena
+- Frederico Henrique Pires da Silva
+- Gustavo Vieira Fonseca
+- Marcos Vinicius Nunes dos Santos
+- Maria Luiza de Oliveira Campos
+- Matheus da Costa Silva
+
 ## Consultas
 
 - `reforma tributária` — qualquer uma das palavras (ou "Todas", na interface)
