@@ -14,6 +14,14 @@ python buscador.py                       # abre http://localhost:8026
 
 O arquivo `corpus_eleicoes_2026_final.csv` (Etapa 1) deve estar na pasta do projeto.
 
+## Base de Dados (Corpus)
+
+O arquivo `corpus_eleicoes_2026_final.csv` excede o limite de 100 MB do Git e está disponível na aba de Releases:
+
+1. Baixe o arquivo na [Release v1.0](https://github.com/MatheusCS1901/radar-2026/releases/tag/v1.0).
+2. Extraia o `corpus_eleicoes_2026_final.csv` na pasta raiz do projeto.
+3. Siga os comandos de indexação (`preparar` e `construir`).
+
 ## Consultas
 
 - `reforma tributária` — qualquer uma das palavras (ou "Todas", na interface)
