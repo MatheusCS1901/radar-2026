@@ -1,0 +1,17 @@
+# Ambiente virtual e cache do Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Base de dados gigante e índices gerados localmente
+corpus_eleicoes_2026_final.csv
+*.csv.gz
+*.jsonl.gz
+dados/
+
+# Dados brutos da coleta (caso existam na pasta completa)
+coleta/
+estado/
+pyspider/
+*.db
