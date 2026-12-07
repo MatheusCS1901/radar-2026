@@ -3,6 +3,17 @@
 Trabalho de Recuperação de Informação na Web. Sistema completo, sem banco de dados:
 índice invertido em arquivos, ranqueamento BM25, busca por frase e interface web local.
 
+## Integrantes
+
+Projeto desenvolvido para a disciplina de **Recuperação de Dados e Informações da Web** (PUC Minas):
+
+- Eberson Soares Sena
+- Frederico Henrique Pires da Silva
+- Gustavo Vieira Fonseca
+- Marcos Vinicius Nunes dos Santos
+- Maria Luiza de Oliveira Campos
+- Matheus da Costa Silva
+
 ## Como rodar (Python 3.8)
 
 ```
@@ -21,17 +32,6 @@ O arquivo `corpus_eleicoes_2026_final.csv` excede o limite de 100 MB do Git e es
 1. Baixe o arquivo na [Release v1.0](https://github.com/MatheusCS1901/radar-2026/releases/tag/v1.0).
 2. Extraia o `corpus_eleicoes_2026_final.csv` na pasta raiz do projeto.
 3. Siga os comandos de indexação (`preparar` e `construir`).
-
-## Integrantes
-
-Projeto desenvolvido para a disciplina de **Recuperação de Dados e Informações da Web** (PUC Minas):
-
-- Eberson Soares Sena
-- Frederico Henrique Pires da Silva
-- Gustavo Vieira Fonseca
-- Marcos Vinicius Nunes dos Santos
-- Maria Luiza de Oliveira Campos
-- Matheus da Costa Silva
 
 ## Consultas
 
